@@ -25,11 +25,6 @@ export function ProjectCaseStudy({ project, onBack, onSelectProject }) {
               <h1>{project.title}</h1>
               <p className="lede">{cs.lede}</p>
             </div>
-            <div className="lt-slot">
-              <div className="lt-stamp" aria-hidden="true">
-                {cs.stamp}
-              </div>
-            </div>
           </div>
 
           <dl className="facts">
